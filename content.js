@@ -207,7 +207,8 @@ window.GAMEREALM_CONTENT = {
     paper: { url: "https://arxiv.org/abs/2611.23140", label: "Technical report" },
     code: { url: "https://github.com/weiguangzhao/GameRealm", label: "Research code" },
     dataset: { url: "https://huggingface.co/datasets/InternRobotics/GameRealm", label: "Dataset" },
-    pi4: { url: "https://yyfz.github.io/pi4", label: "Pi4" }
+    pi4: { url: "https://yyfz.github.io/pi4", label: "Pi4" },
+    trajrealm: { url: "https://purplehihi.github.io/TrajRealm/", label: "TrajRealm" }
   },
   // Author order and affiliations shown below the project title, without links.
   authors: [
